@@ -1,27 +1,182 @@
 <!doctype html>
 <html lang="ru">
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="color-scheme" content="dark" />
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Elite Math Knowledge — репетитор по математике | ОГЭ и ЕГЭ онлайн</title>
+    <meta
+      name="description"
+      content="Онлайн-репетитор по математике для 5–11 классов. Подготовка к ОГЭ и ЕГЭ, 1 000 ₽ за 60 минут, первый урок 30 минут бесплатно."
+    />
+    <link rel="canonical" href="https://elitemathknowledge.ru/" />
+    <meta name="robots" content="index, follow" />
     <meta name="theme-color" content="#0a0a0a" />
-    <meta name="description" content="Elite Math Knowledge — онлайн-репетитор по математике для 5–11 классов. Школьная программа, ОГЭ и ЕГЭ. 1 000 ₽ за 60 минут, первый урок 30 минут бесплатно." />
+    <meta name="color-scheme" content="dark" />
+
     <link rel="icon" href="/roman-math/favicon.png" type="image/png" />
-    <title>Elite Math Knowledge — репетитор по математике</title>
-    <!-- Превью ссылки. После деплоя заменить og:image и twitter:image на абсолютный URL домена. -->
+    <link rel="apple-touch-icon" href="/roman-math/favicon.png" />
+
+    <link rel="preload" href="/roman-math/fonts/onest-cyrillic.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/roman-math/fonts/onest-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/roman-math/fonts/literata-cyrillic.woff2" as="font" type="font/woff2" crossorigin />
+
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Elite Math Knowledge" />
     <meta property="og:locale" content="ru_RU" />
     <meta property="og:title" content="Elite Math Knowledge — репетитор по математике" />
-    <meta property="og:description" content="Онлайн, 5–11 классы, ОГЭ и ЕГЭ. 1 000 ₽ за 60 минут, первый урок 30 минут бесплатно." />
-    <meta property="og:url" content="https://sigmanagibator2005.github.io/roman-math/" />
-    <meta property="og:image" content="https://sigmanagibator2005.github.io/roman-math/og-image.png" />
+    <meta
+      property="og:description"
+      content="Онлайн, 5–11 классы, ОГЭ и ЕГЭ. 1 000 ₽ за 60 минут, первый урок 30 минут бесплатно."
+    />
+    <meta property="og:url" content="https://elitemathknowledge.ru/" />
+    <meta property="og:image" content="https://elitemathknowledge.ru/og-image.png" />
+    <meta property="og:image:type" content="image/png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Elite Math Knowledge — репетитор по математике" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Elite Math Knowledge — репетитор по математике" />
-    <meta name="twitter:description" content="Онлайн, 5–11 классы, ОГЭ и ЕГЭ. Первый урок 30 минут бесплатно." />
-    <meta name="twitter:image" content="https://sigmanagibator2005.github.io/roman-math/og-image.png" />
+    <meta
+      name="twitter:description"
+      content="Онлайн, 5–11 классы, ОГЭ и ЕГЭ. 1 000 ₽ за 60 минут, первый урок 30 минут бесплатно."
+    />
+    <meta name="twitter:image" content="https://elitemathknowledge.ru/og-image.png" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://elitemathknowledge.ru/#roman",
+            "name": "Роман",
+            "jobTitle": "Репетитор по математике",
+            "description": "Онлайн-репетитор по математике для 5–11 классов, подготовка к ОГЭ и ЕГЭ.",
+            "url": "https://elitemathknowledge.ru/",
+            "image": "https://elitemathknowledge.ru/images/portrait-full.webp",
+            "sameAs": ["https://t.me/fortunategrandson"],
+            "knowsAbout": ["Математика", "ОГЭ", "ЕГЭ"]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://elitemathknowledge.ru/#website",
+            "url": "https://elitemathknowledge.ru/",
+            "name": "Elite Math Knowledge",
+            "inLanguage": "ru",
+            "publisher": { "@id": "https://elitemathknowledge.ru/#roman" }
+          },
+          {
+            "@type": "Service",
+            "@id": "https://elitemathknowledge.ru/#lessons",
+            "name": "Занятия по математике онлайн",
+            "serviceType": "Репетиторство по математике",
+            "description": "Онлайн-занятия по математике для 5–11 классов: школьная программа, ОГЭ и ЕГЭ.",
+            "provider": { "@id": "https://elitemathknowledge.ru/#roman" },
+            "areaServed": { "@type": "Country", "name": "Россия" },
+            "availableChannel": {
+              "@type": "ServiceChannel",
+              "serviceUrl": "https://t.me/fortunategrandson",
+              "availableLanguage": "ru"
+            },
+            "offers": [
+              {
+                "@type": "Offer",
+                "name": "Занятие 60 минут",
+                "price": "1000",
+                "priceCurrency": "RUB",
+                "description": "Одно занятие по математике: 60 минут, онлайн, один на один."
+              },
+              {
+                "@type": "Offer",
+                "name": "Первый урок",
+                "price": "0",
+                "priceCurrency": "RUB",
+                "description": "Первый урок 30 минут, бесплатно."
+              }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://elitemathknowledge.ru/#faq",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Сколько стоит занятие?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "1 000 ₽ за 60 минут."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Первый урок действительно бесплатный?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Да. Первый урок — 30 минут, бесплатно. На нём мы познакомимся, разберём несколько задач и определим, с чего начать."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Сколько длится занятие?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "60 минут — стандарт. Но можно иначе: 30 или 45 минут, полтора-два часа — как удобнее."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Как проходят занятия?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Онлайн, один на один, на общей доске: разбираем теорию и решаем задачи. От очных отличаются только тем, что никуда не надо ехать."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Что нужно для занятия?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Ноутбук или планшет. Discord и доска — бесплатные, учебники покупать и программы ставить не нужно."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "С какими классами вы работаете?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "С 5 по 11 класс. Готовлю к ОГЭ и ЕГЭ, помогаю с текущей школьной программой и пробелами."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Сколько раз в неделю заниматься?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Обычно 1–2 раза — зависит от цели. Если нужно успеть к сроку, можно чаще."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Как записаться?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Напишите в Telegram @fortunategrandson. Договоримся о времени первого урока."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Можно ли начать, если есть пробелы в прошлых темах?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Да. Возвращаемся к нужной теме и закрываем пробел, прежде чем идти дальше."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+
     <!-- Yandex.Metrika counter -->
     <script>
       (function (m, e, t, r, i, k, a) {
@@ -33,15 +188,164 @@
       ym(114895164, 'init', { clickmap: true, trackLinks: true, accurateTrackBounce: true });
     </script>
     <!-- /Yandex.Metrika counter -->
-    <script type="module" crossorigin src="/roman-math/assets/index-DOlRlFus.js"></script>
-    <link rel="modulepreload" crossorigin href="/roman-math/assets/rolldown-runtime-Dl_DZoUm.js">
-    <link rel="stylesheet" crossorigin href="/roman-math/assets/index-Do5cJiI-.css">
+
+    <script type="module" crossorigin src="/roman-math/assets/index-BZsC2t03.js"></script>
+    <link rel="stylesheet" crossorigin href="/roman-math/assets/index-YzChvVJI.css">
   </head>
   <body>
-    <div id="root"></div>
+    <a class="skip-link" href="#main">Перейти к содержанию</a>
+
+    <div class="site-shell">
+      <div class="page-background" aria-hidden="true">
+        <thermal-flow palette="indigo" shape="drift" speed="0.45" grain="0.45" interactive="false"></thermal-flow>
+        <div class="page-scrim"></div>
+      </div>
+
+      <main id="main" class="container">
+        <header class="hero">
+          <img
+            src="/roman-math/images/portrait-full.webp"
+            alt="Роман, репетитор по математике"
+            width="80"
+            height="80"
+            class="portrait"
+          />
+          <h1 class="hero-title">Я Роман,<br />репетитор по математике</h1>
+          <p class="hero-lead">
+            Готовлю к ОГЭ и ЕГЭ, 5–11 классы — онлайн, один на один, на общей доске.
+          </p>
+
+          <div class="offer-note">
+            <p class="offer-line">Первый урок — 30 минут, бесплатно</p>
+            <p class="offer-price">1&nbsp;000&nbsp;₽ за 60 минут</p>
+          </div>
+
+          <p class="hero-action">
+            <a
+              class="action-primary"
+              href="https://t.me/fortunategrandson"
+              target="_blank"
+              rel="noopener noreferrer"
+            >Написать в Telegram</a>
+          </p>
+
+          <figure class="hero-example">
+            <img
+              src="/roman-math/images/geometry-lesson.webp"
+              alt="Рукописное решение геометрической задачи на онлайн-доске"
+              width="980"
+              height="580"
+              decoding="async"
+            />
+            <figcaption>
+              <span class="caption-strong">Пример разбора</span>
+              <span>Геометрия, онлайн-доска</span>
+            </figcaption>
+          </figure>
+        </header>
+
+        <section class="section" id="faq" aria-labelledby="faq-title">
+          <p class="eyebrow">Вопросы</p>
+          <h2 class="section-title" id="faq-title">Коротко о главном</h2>
+
+          <div class="faq">
+            <details>
+              <summary>Сколько стоит занятие?</summary>
+              <p>1&nbsp;000&nbsp;₽ за 60 минут.</p>
+            </details>
+
+            <details>
+              <summary>Первый урок действительно бесплатный?</summary>
+              <p>
+                Да. Первый урок — 30 минут, бесплатно. На нём мы познакомимся, разберём несколько
+                задач и определим, с чего начать.
+              </p>
+            </details>
+
+            <details>
+              <summary>Сколько длится занятие?</summary>
+              <p>
+                60 минут — стандарт. Но можно иначе: 30 или 45 минут, полтора-два часа — как
+                удобнее.
+              </p>
+            </details>
+
+            <details>
+              <summary>Как проходят занятия?</summary>
+              <p>
+                Онлайн, один на один, на общей доске: разбираем теорию и решаем задачи. От очных
+                отличаются только тем, что никуда не надо ехать.
+              </p>
+            </details>
+
+            <details>
+              <summary>Что нужно для занятия?</summary>
+              <p>
+                Ноутбук или планшет. Discord и доска — бесплатные, учебники покупать и программы
+                ставить не нужно.
+              </p>
+            </details>
+
+            <details>
+              <summary>С какими классами вы работаете?</summary>
+              <p>
+                С 5 по 11 класс. Готовлю к ОГЭ и ЕГЭ, помогаю с текущей школьной программой
+                и пробелами.
+              </p>
+            </details>
+
+            <details>
+              <summary>Сколько раз в неделю заниматься?</summary>
+              <p>
+                Обычно 1–2 раза — зависит от цели. Если нужно успеть к сроку, можно чаще.
+              </p>
+            </details>
+
+            <details>
+              <summary>Как записаться?</summary>
+              <p>Напишите в Telegram @fortunategrandson. Договоримся о времени первого урока.</p>
+            </details>
+
+            <details>
+              <summary>Можно ли начать, если есть пробелы в прошлых темах?</summary>
+              <p>Да. Возвращаемся к нужной теме и закрываем пробел, прежде чем идти дальше.</p>
+            </details>
+          </div>
+        </section>
+
+        <section class="final-cta" aria-labelledby="final-title">
+          <p class="eyebrow">Первый шаг</p>
+          <h2 class="final-title" id="final-title">Первый урок — 30&nbsp;минут, бесплатно</h2>
+          <p class="final-text">
+            Познакомимся, разберём несколько задач и решим, с чего начать.
+          </p>
+          <a
+            class="action-primary"
+            href="https://t.me/fortunategrandson"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Написать в Telegram</a>
+          <p class="final-note">Дальше — 1&nbsp;000&nbsp;₽ за 60 минут.</p>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div>
+          <span class="footer-brand">Elite Math Knowledge</span>
+          <span class="footer-note">Математика с Романом</span>
+        </div>
+        <a
+          class="footer-link"
+          href="https://t.me/fortunategrandson"
+          target="_blank"
+          rel="noopener noreferrer"
+        >Telegram</a>
+      </footer>
+    </div>
+
     <noscript>
       <div>
-        <img src="https://mc.yandex.ru/watch/114895164" style="position:absolute; left:-9999px;" alt="" />
+        <img src="https://mc.yandex.ru/watch/114895164" style="position:absolute; left:-9999px" alt="" />
       </div>
     </noscript>
   </body>
