@@ -1,4 +1,4 @@
-(function(){let e=document.createElement(`link`).relList;if(e&&e.supports&&e.supports(`modulepreload`))return;for(let e of document.querySelectorAll(`link[rel="modulepreload"]`))n(e);new MutationObserver(e=>{for(let t of e)if(t.type===`childList`)for(let e of t.addedNodes)e.tagName===`LINK`&&e.rel===`modulepreload`&&n(e)}).observe(document,{childList:!0,subtree:!0});function t(e){let t={};return e.integrity&&(t.integrity=e.integrity),e.referrerPolicy&&(t.referrerPolicy=e.referrerPolicy),t.credentials=e.crossOrigin===`use-credentials`?`include`:e.crossOrigin===`anonymous`?`omit`:`same-origin`,t}function n(e){if(e.ep)return;e.ep=!0;let n=t(e);fetch(e.href,n)}})();var e=`attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}`,t=`precision highp float;
+import"./components-DK6wfiUE.js";var e=`attribute vec2 a;void main(){gl_Position=vec4(a,0.,1.);}`,t=`precision highp float;
 uniform vec2 R,M;uniform float T,X,PW,GN;uniform vec4 K[4];uniform vec3 CA[6],CB[6];uniform int SA,SB;
 float h1(vec2 p){vec3 a=fract(vec3(p.xyx)*.1031);a+=dot(a,a.yzx+33.33);return fract((a.x+a.y)*a.z);}
 vec2 h2(vec2 p){float a=h1(p+71.7)*6.2832;return vec2(cos(a),sin(a));}
