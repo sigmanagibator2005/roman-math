@@ -1,1 +1,0 @@
-import"./components-ILQ-PP7R.js";var e=0x6d9293c,t=`https://t.me/fortunategrandson`,n=`telegram_click`;function r(){document.addEventListener(`click`,r=>{r.target instanceof Element&&r.target.closest(`a[href^="${t}"]`)&&typeof window.ym==`function`&&window.ym(e,`reachGoal`,n)},{passive:!0})}r();
