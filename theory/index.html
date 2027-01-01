@@ -3,67 +3,46 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Бесплатная теория, задачи с решениями и тренировочные варианты по математике и физике для ОГЭ и ЕГЭ. 133 темы, 967 задач, без регистрации.">
+  <meta name="description" content="Карты ОГЭ и ЕГЭ 2027 по математике и физике. Теория по темам и задачи с подсказками и решениями, бесплатно и без регистрации.">
   <meta name="theme-color" content="#0a0a0a">
   <meta name="color-scheme" content="dark">
   <link rel="canonical" href="https://elitemathknowledge.ru/theory/">
   <link rel="icon" href="/favicon.png" type="image/png">
   <title>Подготовка к ОГЭ и ЕГЭ · Elite Math Knowledge</title>
-  <script type="module" crossorigin src="/assets/index-AYNyH5ln.js"></script>
-  <link rel="modulepreload" crossorigin href="/assets/thermal-flow-BxNzwitM.js">
-  <link rel="stylesheet" crossorigin href="/assets/thermal-flow-CUtKodb3.css">
-  <link rel="stylesheet" crossorigin href="/assets/index-CYFezFI9.css">
+  <script type="module" crossorigin src="/assets/index-dTJj8hsn.js"></script>
+  <link rel="modulepreload" crossorigin href="/assets/components-o6_DVkAO.js">
+  <link rel="stylesheet" crossorigin href="/assets/components-CUtKodb3.css">
+  <link rel="stylesheet" crossorigin href="/assets/index-MuKZSx39.css">
 </head>
 <body class="study-body">
   <a class="skip-link" href="#main">Перейти к содержанию</a>
 
   <div class="site-shell">
-    <div class="page-background" aria-hidden="true">
-      <thermal-flow palette="indigo" shape="drift" speed="0.45" grain="0.45" interactive="false"></thermal-flow>
-      <div class="page-scrim study-scrim"></div>
-    </div>
-
     <header class="study-top">
       <div class="study-wrap study-topbar">
-        <a class="study-brand" href="/">Elite Math Knowledge</a>
-        <nav id="study-modes" aria-label="Разделы материалов"></nav>
-        <div class="study-top-actions">
-          <a class="study-top-link" href="/">О занятиях</a>
-          <a class="action-primary study-cta" href="https://t.me/fortunategrandson" target="_blank" rel="noopener noreferrer">Записаться</a>
-        </div>
+        <a class="study-brand" href="/" aria-label="На главную Elite Math Knowledge">
+          <span aria-hidden="true">←</span> Elite Math Knowledge
+        </a>
+        <a class="action-primary study-cta" href="https://t.me/fortunategrandson" target="_blank" rel="noopener noreferrer">Написать в Telegram</a>
       </div>
     </header>
 
-    <main class="study-wrap study-page" id="main">
+    <main class="study-wrap study-page" id="main" tabindex="-1">
       <header class="study-hero">
-        <p class="eyebrow">Бесплатно · без регистрации</p>
-        <h1>Теория и задачи для ОГЭ и ЕГЭ</h1>
-        <p class="study-hero-sub">
-          Математика и физика по пяти экзаменам: объяснения простыми словами, формулы,
-          задачи с решениями из открытого банка ФИПИ и тренировочные варианты.
-        </p>
-        <ul class="study-hero-facts" aria-label="Что в разделе">
-          <li><strong>133</strong> темы</li>
-          <li><strong>967</strong> задач с решениями</li>
-          <li><strong>5</strong> экзаменов</li>
-        </ul>
-        <div class="study-pickers">
-          <div class="study-picker">
-            <span class="study-picker-label">Предмет</span>
-            <nav id="subjects" class="study-picker-nav" aria-label="Предмет"></nav>
-          </div>
-          <span class="study-picker-sep" aria-hidden="true"></span>
-          <div class="study-picker">
-            <span class="study-picker-label">Экзамен</span>
-            <nav id="exams" class="study-picker-nav" aria-label="Экзамен"></nav>
-          </div>
+        <div class="study-intro">
+          <h1>Материалы для<br>ОГЭ и ЕГЭ</h1>
+          <p>Выберите экзамен. Для каждого номера есть темы, теория и задачи с подсказками и решениями. Бесплатно, без регистрации.</p>
         </div>
+        <nav id="study-exams" aria-label="Выбор экзамена"></nav>
       </header>
+
+      <nav id="study-modes" aria-label="Разделы материалов"></nav>
 
       <div class="study-layout" id="study-layout">
         <aside class="study-sidebar" id="study-sidebar" hidden>
           <details id="topic-menu" open>
-            <summary>Оглавление</summary>
+            <summary>Темы</summary>
+            <input id="topic-query" type="search" aria-label="Поиск по темам" placeholder="Найти тему" autocomplete="off">
             <nav id="chapters" aria-label="Темы"></nav>
           </details>
         </aside>
